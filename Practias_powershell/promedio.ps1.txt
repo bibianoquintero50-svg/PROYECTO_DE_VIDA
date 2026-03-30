@@ -1,0 +1,12 @@
+$numero = [int]$numero
+ $promedio= [int]$promedio
+ $cantidad= [int]$cantidad
+ $i = [int]$i
+ $suma = [int]$suma
+ $cantidad = Read-host "digite cantidad de notas"
+ for ($i = 1; $i -le $cantidad; $i +=1) {
+ $numero = Read-host "digite los numeros"
+ $suma = $suma + $numero
+ }
+ $promedio = $suma / $cantidad
+ write-output "tu promedio fue de:$promedio"
